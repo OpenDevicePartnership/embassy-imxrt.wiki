@@ -16,4 +16,4 @@ For example, `p.clkctl0.adc0fclkdiv().write(|w| unsafe { w.div().bits(0x0) });` 
           <resetMask>0xE00000FF</resetMask>
 ```
   
-To get the correct behavior, we should have called modify() or write all the bitfields instead. So take care when you are calling write() but not writing all the bitfields.
+To get the correct behavior, one should have called modify() or write all the bitfields instead. So take care when you are calling write() but not writing all the bitfields.
