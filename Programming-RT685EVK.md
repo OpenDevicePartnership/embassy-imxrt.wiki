@@ -12,7 +12,7 @@ There are 2 options here (only use one of them):
 
 # Steps
 1. Install the newest version of probe-rs from GitHub: `cargo install probe-rs-tools --git https://github.com/probe-rs/probe-rs --locked --force`
-1. Navigate to embassy-imxrt repo under `examples/rt685s-evk` and run `cargo run --bin adc` to run the simple ADC example (pending a PR submission)
+1. Navigate to embassy-imxrt repo under `examples/rt685s-evk` and run `cargo run --bin adc` to run the simple ADC example
 1. If everything works correctly, you should see the following RTT prints from the MCU:
    ```
    INFO  I am the ADC example
