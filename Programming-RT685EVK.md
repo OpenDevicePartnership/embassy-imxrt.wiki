@@ -10,8 +10,7 @@ the device through probe-rs.
 Used for flashing and debugging. Installed via `cargo`:
 
 ```console
-$ cargo install probe-rs-tools \
-	--git https://github.com/probe-rs/probe-rs --locked --force
+$ cargo install probe-rs-tools --git https://github.com/probe-rs/probe-rs --locked --force
 ```
 
 ## Segger JLink Tools
