@@ -10,6 +10,13 @@ There are 2 options here (only use one of them):
 1. Single USB connection to LINK USB J5  
    * Make sure the LPC4330FET180 is programmed with CMSIS firmware through LPCscrypt
 
+If the debug probe is connected and detected correctly, it will show up under `probe-rs list`
+  ```
+  $ probe-rs list
+  The following debug probes were found:
+  [0]: LPC-LINK2 CMSIS-DAP V5.460 -- 1fc9:0090:BTA2BQHR (CMSIS-DAP)
+  ```
+
 # Steps
 1. Install the newest version of probe-rs from GitHub: `cargo install probe-rs-tools --git https://github.com/probe-rs/probe-rs --locked --force`
 1. Navigate to embassy-imxrt repo under `examples/rt685s-evk` and run `cargo run --bin adc` to run the simple ADC example
