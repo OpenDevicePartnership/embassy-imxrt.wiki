@@ -44,7 +44,7 @@ can detect your LINK2 probe:
 $ probe-rs list
   The following debug probes were found:
   [0]: LPC-LINK2 CMSIS-DAP V5.460 -- 1fc9:0090:BTA2BQHR (CMSIS-DAP)
-  ```
+```
 
 After verifying, we can finally run an example on our RT685s EVK:
 
