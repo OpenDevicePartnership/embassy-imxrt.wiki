@@ -139,5 +139,8 @@ INFO  I am the ADC example
 
 * If Segger JLink debug probe is not set up correctly, then you might run into
   JLink errors
+
+Verify that you have installed the WINUSB driver, and are not using the standard SEGGER J-Link driver bundled with SEGGER's tools. If you are using SEGGER's driver, you will see a complaint from probe-rs that communication could not be established, and to check https://zadig.akeo.ie/ for the correct USB driver. Follow this link, and run the Zadig 2.9 executable provided in the zip archive. From there, select Options -> View All Devices, navigate the drop down menu to J-Link, and press the replace driver button. After the installation has completed, probe-rs should be able to connect and work with your J-Link.
+
 * If the latest probe-rs is not installed from GitHub directly, you will get a
   unknown target error.
