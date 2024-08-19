@@ -4,7 +4,11 @@ This guide illustrates how to use the integrated debugger within VS Code to debu
 
 # Requirements
 
-Please see [Programming RT685EVK](https://github.com/pop-project/embassy-imxrt/wiki/Programming-RT685EVK) for initial hardware and software setup.
+1. Please see [Programming RT685EVK](https://github.com/pop-project/embassy-imxrt/wiki/Programming-RT685EVK) for initial hardware and software setup.
+2. Ensure you have the recommended VS Code extensions installed.  
+VS Code should prompt you if they are not installed, but if not, head to the `Extensions` tab and search for `@recommended:workspace`:
+
+![extensions](https://github.com/user-attachments/assets/0cac3415-1f91-4d3d-bb45-feadab2b3a30)
 
 # Guide
 
