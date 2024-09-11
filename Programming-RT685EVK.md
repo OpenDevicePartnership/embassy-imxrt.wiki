@@ -144,3 +144,69 @@ Verify that you have installed the WINUSB driver, and are not using the standard
 
 * If the latest probe-rs is not installed from GitHub directly, you will get a
   unknown target error.
+
+# Recovery
+
+If, for some reason, you are unable to attach to the EVK via SWD/JTAG,
+then it's likely that the currently flashed FW has misconfigured the
+HW enough that the Coresight Debug Subsystem isn't running correctly
+which ends up preventing any SWD/JTAG communication from being
+successful.
+
+In order to sort this out, we will temporarily change the boot mode
+such that the offending code in flash doesn't get to run.
+
+## Failure Symptoms
+
+If you see a message like below, you probably need to recover the
+image in the flash:
+
+```console
+Error: Connecting to the chip was unsuccessful.
+
+Caused by:
+    0: An ARM specific error occurred.
+    1: A timeout occurred during an operation.
+error: process didn't exit successfully: `probe-rs run --chip MIMXRT685SFVKB target\thumbv8m.main-none-eabihf\debug\IMAGE_NAME` (exit code: 1)
+```
+
+## Setting it up
+
+Boot mode is selected by SW2, close to the SD Card Cage.
+
+![ON-OFF-ON](https://github.com/user-attachments/assets/a657c027-3f04-4dae-8ffe-c50446dbe7ac)
+
+By default, it should be set to `ON-OFF-ON`, which translates to
+FlexSPI Port B. We want to negate all bits, getting to
+`OFF-ON-OFF`.
+
+![OFF-ON-OFF](https://github.com/user-attachments/assets/eb010af1-474d-456a-aa82-0fcfe811b3be)
+
+The MCU is now in DFU Boot, meaning it will run off of some internal
+ROM that contains a DFU FW implementation. We don't really need DFU,
+just need to prevent our bogus image from running. At this moment, SWD
+should be functional. Plug your USB cable to J5 (if using LINK2 probe)
+or J6 (if using external Probe through J2) and download a working
+binary to the flash:
+
+```console
+$ probe-rs download --chip MIMXRT685SFVKB target\thumbv8m.main-none-eabihf\debug\blinky
+ WARN probe_rs::vendor::nxp::sequences::nxp_armv8m: FlexSPI0 NOR flash config block starts with 0x00000001 (valid blocks start with 0x42464346)
+ WARN probe_rs::vendor::nxp::sequences::nxp_armv8m: FlexSPI0 NOR flash config block starts with 0x00000001 (valid blocks start with 0x42464346)
+      Erasing ✔ [00:00:00] [###############################################] 24.00 KiB/24.00 KiB @ 24.23 KiB/s (eta 0s )
+  Programming ✔ [00:00:03] [################################################] 21.75 KiB/21.75 KiB @ 6.63 KiB/s (eta 0s )
+    Finished in 3.3088844s
+```
+
+In the example above, we're using a `blinky` application from the
+[RT685S PAC
+Examples](https://github.com/felipebalbi/mimxrt685s-examples/blob/main/src/bin/blinky.rs)
+repository, but any known-working binary would suffice.
+
+One this process completes, detach all cables from the board, make
+sure it's trully powered down, negate `SW2` pins again so they read
+`ON-OFF-ON`,
+
+![ON-OFF-ON](https://github.com/user-attachments/assets/a657c027-3f04-4dae-8ffe-c50446dbe7ac)
+
+plug a micro-USB cable to J5 and verify that the LED blinks again.
