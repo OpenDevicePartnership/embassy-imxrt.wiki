@@ -47,3 +47,5 @@ connect
 
 Q or ctrl+c to close jlink.exe
 
+Then try debugging again
+
