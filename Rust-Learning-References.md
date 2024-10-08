@@ -71,6 +71,6 @@ Collection of relevant resources useful to learn Rust. Here we have a set of boo
 1. [Alternative tools written in Rust](https://github.com/TaKO8Ki/awesome-alternatives-in-rust): alternatives to `ls`, `grep`, `cat`, `find`, and many others. Work under Linux and Windows
 2. [Rust Playground](https://play.rust-lang.org/?version=stable&mode=debug&edition=2021): Write Rust with zero setup effort
 3. [GodBolt Rust](https://rust.godbolt.org/z/jd817cfK9): Explore Rust code generation by looking at the produced assembly
-4. [nushel](https://www.nushell.sh/): Modern shell written in rust. Works under Linux, macOS, and Windows
+4. [nushell](https://www.nushell.sh/): Modern shell written in rust. Works under Linux, macOS, and Windows
 5. [starship](https://starship.rs/): If you like powerline, you'll enjoy starship
 6. [Zed](https://zed.dev/): A modern and very fast code editor. Currently macOS only.
