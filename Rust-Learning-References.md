@@ -73,4 +73,4 @@ Collection of relevant resources useful to learn Rust. Here we have a set of boo
 3. [GodBolt Rust](https://rust.godbolt.org/z/jd817cfK9): Explore Rust code generation by looking at the produced assembly
 4. [nushell](https://www.nushell.sh/): Modern shell written in rust. Works under Linux, macOS, and Windows
 5. [starship](https://starship.rs/): If you like powerline, you'll enjoy starship
-6. [Zed](https://zed.dev/): A modern and very fast code editor. Currently macOS only.
+6. [Zed](https://zed.dev/): A modern and very fast code editor. Currently macOS and Linux only.
