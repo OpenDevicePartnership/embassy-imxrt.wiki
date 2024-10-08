@@ -37,6 +37,7 @@ Collection of relevant resources useful to learn Rust. Here we have a set of boo
 5. [Jon Gjengset Youtube Channel](https://www.youtube.com/@jonhoo): Jon does a lot of deep dive into Rust internals. Also delves deep into some major Rust crates
 6. [Blessed.rs](https://blessed.rs/crates): A community-led list of famous crates for varied applications
 7. [This Week In Rust](https://this-week-in-rust.org/): Weekly newsletter discussing some of latest events, learning resources, blog posts, tutorials, videos, etc within the Rust community.
+8. [Embedded Rustacean](https://blog.theembeddedrustacean.com/): Blog dedicated to embedded rust development.
 
 ## Important Rust Crates
 
