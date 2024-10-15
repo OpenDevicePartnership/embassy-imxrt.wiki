@@ -145,6 +145,8 @@ Verify that you have installed the WINUSB driver, and are not using the standard
 * If the latest probe-rs is not installed from GitHub directly, you will get a
   unknown target error.
 
+* If you're unable to flash with a J-link through `probe-rs` try using Segger's J-Flash utility to erase the chip first.
+
 # Recovery
 
 If, for some reason, you are unable to attach to the EVK via SWD/JTAG,
