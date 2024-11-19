@@ -25,7 +25,7 @@ This will install:
 
 ## `git`
 
-Most likely `git` is available from the various package systems of
+Most likely `git` is available from the various package managers of
 different operating systems, here are a few possibilities:
 
 ### Windows
