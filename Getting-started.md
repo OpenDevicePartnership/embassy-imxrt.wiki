@@ -111,8 +111,8 @@ The main Embassy HAL repository is located
 $ git clone https://github.com/pop-project/embassy-imxrt.git
 ```
 
-Once it's cloned, make sure to read our [[Programming
-RT685EVK|Programming-RT685EVK]] guide for details of how to setup the
+Once it's cloned, make sure to read our [[Programming RT685EVK|Programming-RT685EVK]]
+guide for details of how to setup the
 board either with the embedded LINK2 probe or an external JLink.
 
 Once that's done, you should be able to run e.g. the `gpio-blinky`
