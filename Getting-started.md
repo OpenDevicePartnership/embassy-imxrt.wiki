@@ -148,7 +148,7 @@ $ cargo run --bin gpio-blinky
 
 # Further Reading
 
-A few important Wiki pages to reada;
+A few important Wiki pages to read:
 
 1. [[Rust Learning References|Rust-Learning-References]]
 2. [[Programming RT685EVK|Programming-RT685EVK]]
