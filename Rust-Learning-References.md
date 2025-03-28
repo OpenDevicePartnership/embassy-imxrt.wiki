@@ -23,10 +23,9 @@ Collection of relevant resources useful to learn Rust. Here we have a set of boo
 
 ## Documentation
 
-1. [Rust at Microsoft](https://microsofteur.sharepoint.com/teams/Rust): Central internal documentation
-2. [Rust documentation on Code Project](https://www.codeproject.com/Articles/5359719/Rust-Your-Next-Favorite-Language-Getting-Started-G): Code Project is a good resource for all kinds of programming
-3. [Writing an OS in Rust](https://os.phil-opp.com/): Nice blog created by Philipp Oppermann on how to create a Rust executable that does not rely on underlying OS APIs.
-4. [Setting up VScode for Rust](https://code.visualstudio.com/docs/languages/rust): Short step-by-step tutorial on how to setup vscode for Rust development
+1. [Rust documentation on Code Project](https://www.codeproject.com/Articles/5359719/Rust-Your-Next-Favorite-Language-Getting-Started-G): Code Project is a good resource for all kinds of programming
+2. [Writing an OS in Rust](https://os.phil-opp.com/): Nice blog created by Philipp Oppermann on how to create a Rust executable that does not rely on underlying OS APIs.
+3. [Setting up VScode for Rust](https://code.visualstudio.com/docs/languages/rust): Short step-by-step tutorial on how to setup vscode for Rust development
 
 ## Miscellaneous
 
