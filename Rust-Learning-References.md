@@ -16,10 +16,9 @@ Collection of relevant resources useful to learn Rust. Here we have a set of boo
 1. [The Rustlings](https://github.com/rust-lang/rustlings/): Learn Rust by solving progressively harder exercises
 2. [Rust by Example](https://doc.rust-lang.org/rust-by-example/): A selection of idiomatic implementation for various things in Rust
 3. [Exercism Rust Track](https://exercism.org/tracks/rust): Several small challenges to implement with Rust
-4. [Take your first steps with Rust](https://learn.microsoft.com/en-us/training/paths/rust-first-steps/): Microsoft Rust learning path
-5. [Comprehensive Rust](https://google.github.io/comprehensive-rust/): Rust course created and maintained by Google
-6. [Rust Classes](https://rust-classes.com/): Rust training created and maintained by Marcel Ibes
-7. [100 exercises to learn Rust](https://github.com/mainmatter/100-exercises-to-learn-rust) - More practical exercises that build upon each other to flesh out different Rust language constructs
+4. [Comprehensive Rust](https://google.github.io/comprehensive-rust/): Rust course created and maintained by Google
+5. [Rust Classes](https://rust-classes.com/): Rust training created and maintained by Marcel Ibes
+6. [100 exercises to learn Rust](https://github.com/mainmatter/100-exercises-to-learn-rust) - More practical exercises that build upon each other to flesh out different Rust language constructs
 
 ## Documentation
 
