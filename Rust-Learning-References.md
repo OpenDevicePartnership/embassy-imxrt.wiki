@@ -43,15 +43,16 @@ Collection of relevant resources useful to learn Rust. Here we have a set of boo
 
 1. [Clap](https://crates.io/crates/clap): Command line parser and CLI generator
 2. [Tokio](https://crates.io/crates/tokio): Asynchronous runtime
-3. [Serde](https://crates.io/crates/serde): Serializer/Deserializer crate
-4. [Anyhow](https://crates.io/crates/anyhow): Generic, idiomatic error handling
-5. [This error](https://crates.io/crates/thiserror): Automatic implemention of the `Error` trait for custom error types
-6. [Tracing](https://crates.io/crates/tracing): Generic instrumentation support
-7. [Tracing Subscriber](https://crates.io/crates/tracing-subscriber): Utilities for implementing, using, and composing tracing subscribers
-8. [Proptest](https://crates.io/crates/proptest): Property-based testing
-9. [Nom](https://crates.io/crates/nom): Monadic parsing (aka, parser combinators)
-10. [Uefi](https://crates.io/crates/uefi): Rust bindings to UEFI types
-11. [svd2rust](https://crates.io/crates/svd2rust)
+3. [Embassy](https://embassy.dev/): Asynchronous runtime for embedded devices
+4. [Serde](https://crates.io/crates/serde): Serializer/Deserializer crate
+5. [Anyhow](https://crates.io/crates/anyhow): Generic, idiomatic error handling
+6. [This error](https://crates.io/crates/thiserror): Automatic implementation of the `Error` trait for custom error types
+7. [Tracing](https://crates.io/crates/tracing): Generic instrumentation support
+8. [Tracing Subscriber](https://crates.io/crates/tracing-subscriber): Utilities for implementing, using, and composing tracing subscribers
+9. [Proptest](https://crates.io/crates/proptest): Property-based testing
+10. [Nom](https://crates.io/crates/nom): Monadic parsing (aka, parser combinators)
+11. [Uefi](https://crates.io/crates/uefi): Rust bindings to UEFI types
+12. [svd2rust](https://crates.io/crates/svd2rust): Generate a Peripheral Access Crate (PAC) from an SVD file
 
 # Non-free Resources
 
