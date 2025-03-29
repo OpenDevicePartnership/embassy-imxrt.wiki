@@ -67,14 +67,13 @@ Press `Ctrl-C` to quit the example.
 ### (Optionally) Upgrade LINK2 Probe
 
 If `probe-rs` does not detect your probe or if you want to run the latest
-CMSIS-DAP FW, download [LPCScrypt Windows
-Installer](https://www.nxp.com/webapp/Download?colCode=LPCScrypt_2.1.2_5-win)
+CMSIS-DAP FW, download [LinkServer for Microcontrollers](https://www.nxp.com/design/design-center/software/development-software/mcuxpresso-software-and-tools-/linkserver-for-microcontrollers:LINKERSERVER) which contains the LPCScrypt 
 tool to upgrade the FW. After running the installer, open a terminal and
 carefully follow the steps below:
 
 1. Disconnect all cables from your RT685s EVK
 2. Short the jumper JP1 (this places the probe in programming mode, see image below)
-3. From your terminal navigate to `C:\NXP\LPCScrypt_2.1.2_57\scripts`
+3. From your terminal navigate to `C:\NXP\LPCScrypt_2.1.3_83\scripts`
 4. Run the script `.\program_CMSIS.cmd`
 
 ![IMG_6005](https://github.com/user-attachments/assets/66194255-55f7-4e01-9d7f-fc730ae44da3)
